@@ -16,7 +16,7 @@ npm -v
 아래 명령어로 코드를 다운로드하고 폴더로 이동합니다:
   
 
-git clone https://github.com/yeobaek-blank/WEB_Yeobaek_Hub.git
+git clone https://github.com/yeobaek-blank/LAB1_WEB_Yeobaek_Hub.git
 cd WEB_Yeobaek_Hub
 
 
